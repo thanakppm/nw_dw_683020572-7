@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    descripion: ข้อมูล northwind ที่โหลดจาก CSV
+    schema: raw
+    table:
+    - name: suppliers
+      descripion: ผู้จำหน่ายสินค้า
