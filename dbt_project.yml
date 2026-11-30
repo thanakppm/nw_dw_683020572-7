@@ -13,7 +13,7 @@ target-path: "target"
 clean-targets: ["target", "dbt_packages"]
 
 models:
-  northwind:
+  northwind_dw:
     staging:
       +schema: staging          # ชั้นพักข้อมูล: เปลี่ยนชื่อคอลัมน์ แปลงชนิดข้อมูล
       +materialized: view
