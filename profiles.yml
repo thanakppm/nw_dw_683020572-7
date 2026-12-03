@@ -1,5 +1,5 @@
 # การเชื่อมต่อของ dbt — เก็บไว้ในโฟลเดอร์โปรเจกต์ได้ เพราะ DuckDB ไม่มีรหัสผ่าน
-northwind_dw:
+northwind:
   target: dev
   outputs:
     dev:
