@@ -62,6 +62,12 @@ dbt build
 python scripts/check_warehouse.py
 ```
 
+ไฟล์ SQL ใน `tests/` เป็น dbt tests ไม่ใช่ไฟล์ Python จึงไม่ควรรันด้วย `python` ใช้คำสั่งนี้เพื่อทดสอบว่า `net_amount` ไม่ติดลบ (ต้องสร้างโมเดลด้วย `dbt build` ก่อน):
+
+```bash
+dbt test --select assert_net_amount_not_negative
+```
+
 รัน SQL โดยส่งคำสั่งตรง ๆ:
 
 ```bash
